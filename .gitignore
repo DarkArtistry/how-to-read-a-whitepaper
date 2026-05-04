@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Claude Code
+.claude/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# LaTeX intermediate / auxiliary files
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Python bytecode
+__pycache__/
+*.pyc
